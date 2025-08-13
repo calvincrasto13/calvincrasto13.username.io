@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calvin Oswin Crasto - Lead Developer & Project Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#welcome">Calvin Crasto</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#welcome" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#connect" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-right">
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- YouTube-Style Loading Progress Bar - POSITIONED BELOW NAVBAR -->
+    <div class="loading-progress-bar" id="loading-progress-bar">
+        <div class="progress-fill-glow" id="progress-fill-glow"></div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas class="confetti-canvas" id="confetti-canvas"></canvas>
+
+    <!-- Final Celebration Modal -->
+    <div class="celebration-modal hidden" id="celebration-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>
+                    <div class="animated-tick celebration-tick">
+                        <svg class="tick-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="tick-path" d="M4.5 12.75L10.5 18.75L19.5 5.25" stroke="#007AFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    Congratulations!
+                </h2>
+                <button class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+            </div>
+            <div class="modal-body">
+                <p>🎉 Congratulations! You've completed learning about me. Let's connect!</p>
+                <div class="modal-actions">
+                    <a href="https://www.linkedin.com/in/calvincrasto/" class="btn btn--linkedin" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                        Connect with me
+                    </a>
+                    <a href="mailto:calvincrasto13@gmail.com" class="btn btn--secondary" target="_blank">
+                        <i class="fas fa-envelope"></i>
+                        Send Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Section -->
+    <section class="section-checkpoint" id="welcome" data-checkpoint="0">
+        <div class="container">
+            <div class="welcome-content">
+                <div class="welcome-text">
+                    <h1 class="welcome-title">
+                        <span class="title-line">Calvin Oswin</span>
+                        <span class="title-line">Crasto</span>
+                    </h1>
+                    <p class="welcome-subtitle">Lead Developer & Project Manager</p>
+                    <p class="welcome-description">Experienced Lead Developer and Project Manager with expertise in React.js, Angular, Python, and AI/ML technologies. Currently pursuing Project Management and AI specializations while delivering innovative solutions in the Greater Toronto Area.</p>
+                    <div class="welcome-buttons">
+                        <a href="#connect" class="btn btn--primary">Get In Touch</a>
+                        <a href="#about" class="btn btn--secondary">Start Journey</a>
+                    </div>
+                </div>
+                <div class="welcome-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-label">Major Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Team Members Led</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-checkpoint" id="about" data-checkpoint="1">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Background and expertise</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am an experienced Lead Developer and Project Manager with over 5 years of expertise in full-stack development, team leadership, and cutting-edge AI/ML technologies. Currently based in Ontario, Canada, I combine technical excellence with strategic project management to deliver innovative solutions.</p>
+                    <p>My journey spans from hands-on development with React.js, Angular, and Node.js to strategic project leadership using Agile methodologies. I've successfully led cross-functional teams through complete software development lifecycles, from requirements gathering to deployment and maintenance.</p>
+                    <p>I'm particularly passionate about AI/ML integration, having worked on NLP projects and fine-tuned transformer models. My goal is to bridge the gap between cutting-edge technology and practical business solutions while continuing to expand my expertise through ongoing graduate studies.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-code"></i>
+                        <h4>Full Stack Development</h4>
+                        <p>Expert in modern web technologies including React, Angular, Node.js, and Python</p>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <h4>Project Management</h4>
+                        <p>Certified in Agile/SCRUM methodologies with experience leading cross-functional teams</p>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-brain"></i>
+                        <h4>AI/ML Integration</h4>
+                        <p>Experience with NLP, transformer models, and AI-driven solutions for business problems</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section-checkpoint" id="experience" data-checkpoint="2">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Work Experience</h2>
+                <p class="section-subtitle">Career timeline</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">Sept 2024 - April 2025</div>
+                        <h3 class="timeline-title">Lead Developer, Manager</h3>
+                        <h4 class="timeline-company">iPOTs - Toronto</h4>
+                        <p class="timeline-description">Leading complete project lifecycle for iPOTs Kids audiobook web application from concept to deployment.</p>
+                        <ul class="timeline-achievements">
+                            <li>Led complete project lifecycle for iPOTs Kids audiobook web application from concept to deployment</li>
+                            <li>Pioneered end-to-end development using React.js and JavaScript with reusable UI components</li>
+                            <li>Built intuitive book browsing and search system using filtering logic and optimized data rendering</li>
+                            <li>Integrated audio playback with synchronized page transitions and interactive playbook controls</li>
+                            <li>Engineered custom content management system (CMS) interface for audiobook uploads</li>
+                            <li>Utilized React Hooks and React Router to manage application states</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">React Hooks</span>
+                            <span class="tech-tag">React Router</span>
+                            <span class="tech-tag">CMS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">June 2022 - Aug 2023</div>
+                        <h3 class="timeline-title">Full Stack Developer, Associate Manager</h3>
+                        <h4 class="timeline-company">Fourth Signal India Pvt. Ltd - India</h4>
+                        <p class="timeline-description">Led team of 5 developers in Agile environment while enhancing application security and performance.</p>
+                        <ul class="timeline-achievements">
+                            <li>Led team of 5 developers in Agile environment utilizing JIRA for project management</li>
+                            <li>Leveraged Jenkins for continuous integration and deployment (CI/CD)</li>
+                            <li>Enhanced application security by resolving 38 critical vulnerabilities in FSDataBridge Web Application</li>
+                            <li>Participated in full development life cycle including technical interviews and hiring processes</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Agile</span>
+                            <span class="tech-tag">JIRA</span>
+                            <span class="tech-tag">Jenkins</span>
+                            <span class="tech-tag">CI/CD</span>
+                            <span class="tech-tag">Team Leadership</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">Dec 2021 - June 2022</div>
+                        <h3 class="timeline-title">Full Stack Developer</h3>
+                        <h4 class="timeline-company">Fourth Signal India Pvt. Ltd - India</h4>
+                        <p class="timeline-description">Implemented Covenant Management application and overhauled FSDataBridge with significant performance improvements.</p>
+                        <ul class="timeline-achievements">
+                            <li>Implemented Covenant Management application for FsNxt and launched on Google Play and iOS App Store</li>
+                            <li>Overhauled FSDataBridge from AngularJS to latest iteration with 40% improvement in loading times</li>
+                            <li>Optimized application performance through code refactoring and database optimization (20% server load reduction)</li>
+                            <li>Developed JWT authentication API resulting in 70% decrease in login-related errors</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">AngularJS</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Mobile Apps</span>
+                            <span class="tech-tag">Performance Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">Dec 2020 – Sept 2021</div>
+                        <h3 class="timeline-title">Software Developer</h3>
+                        <h4 class="timeline-company">TOMTech - India</h4>
+                        <p class="timeline-description">Enhanced SaaS application "OrderOn" implementing OOP principles and achieving significant performance improvements.</p>
+                        <ul class="timeline-achievements">
+                            <li>Enhanced SaaS application "OrderOn" implementing OOP principles on Angular framework</li>
+                            <li>Revamped dynamic data retrieval architecture (35% loading speed boost, 45% bounce rate reduction)</li>
+                            <li>Constructed NgRx Store leveraging RxJS library (75% loading time improvement, 20% server request reduction)</li>
+                            <li>Implemented caching mechanism using hash maps enhancing application responsiveness</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">NgRx</span>
+                            <span class="tech-tag">RxJS</span>
+                            <span class="tech-tag">OOP</span>
+                            <span class="tech-tag">Caching</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">Feb 2020 - Dec 2020</div>
+                        <h3 class="timeline-title">Junior Software Developer</h3>
+                        <h4 class="timeline-company">TOMTech - India</h4>
+                        <p class="timeline-description">Contributed to "OrderOn" SaaS application development with focus on user experience and development efficiency.</p>
+                        <ul class="timeline-achievements">
+                            <li>Implemented content switching based on user's country enhancing user experience</li>
+                            <li>Contributed to "OrderOn" SaaS application development on Angular framework</li>
+                            <li>Implemented Git and Bitbucket scripting solutions increasing development efficiency by 15%</li>
+                            <li>Developed user location-based content switching (10% engagement increase, 5% bounce rate reduction)</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">Bitbucket</span>
+                            <span class="tech-tag">User Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section-checkpoint" id="projects" data-checkpoint="3">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Key projects and technical innovations</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Information Compliance Model Development</h3>
+                        <span class="project-status">Project Scrum Master</span>
+                    </div>
+                    <p class="project-description">Leading implementation of Natural Language Processing techniques to extract Personally Identifiable Information from government communications and Access to Information requests.</p>
+                    <div class="project-highlights">
+                        <div class="highlight-tag">Implementing RAG techniques for compliance rule comparison</div>
+                        <div class="highlight-tag">Model evaluation using precision, recall, F1-score, and ROC-AUC metrics</div>
+                        <div class="highlight-tag">Employing Agile Methodologies for timely project completion</div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Natural Language Processing</span>
+                        <span class="tech-tag">Retrieval Augmented Generation</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Machine Learning</span>
+                        <span class="tech-tag">Agile Methodologies</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Fine-tuning Phi-2 Model for Mental Health Counselling</h3>
+                        <span class="project-status">NLP Developer</span>
+                    </div>
+                    <p class="project-description">Implementing pre-trained language models for generating contextually relevant responses in mental health counselling conversations using advanced fine-tuning techniques.</p>
+                    <div class="project-highlights">
+                        <div class="highlight-tag">Fine-tuned 2.7 billion parameter Phi-2 model using LoRA method</div>
+                        <div class="highlight-tag">Utilized AutoModelForCausalLM from HuggingFace</div>
+                        <div class="highlight-tag">Conducted evaluation with 70 rows across 8 different versions</div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Phi-2 Model</span>
+                        <span class="tech-tag">HuggingFace</span>
+                        <span class="tech-tag">Low Rank Adaptation</span>
+                        <span class="tech-tag">AutoModelForCausalLM</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Transformer Models</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section-checkpoint" id="skills" data-checkpoint="4">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-subtitle">Technical expertise and competencies</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-level">Expert</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3/LESS</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Swift</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">MATLAB</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Web Development</h3>
+                    <div class="skill-level">Expert</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Angular (2+)</span>
+                        <span class="skill-tag">AngularJS</span>
+                        <span class="skill-tag">NgRx</span>
+                        <span class="skill-tag">RxJS</span>
+                        <span class="skill-tag">NodeJS</span>
+                        <span class="skill-tag">ReactJS</span>
+                        <span class="skill-tag">RESTful WEB API</span>
+                        <span class="skill-tag">JSON</span>
+                        <span class="skill-tag">JWT</span>
+                        <span class="skill-tag">WebSockets</span>
+                        <span class="skill-tag">jQuery</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">React Router</span>
+                        <span class="skill-tag">React Hooks</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Full Stack Development</h3>
+                    <div class="skill-level">Advanced</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OOP</span>
+                        <span class="skill-tag">Dependency Injection</span>
+                        <span class="skill-tag">Clean Code</span>
+                        <span class="skill-tag">TDD</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Microservices Architecture</span>
+                        <span class="skill-tag">NPM</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Databases</h3>
+                    <div class="skill-level">Advanced</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">NoSQL</span>
+                        <span class="skill-tag">Oracle</span>
+                        <span class="skill-tag">AWS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">DevOps & Tools</h3>
+                    <div class="skill-level">Advanced</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">Octopus Deploy</span>
+                        <span class="skill-tag">Jira</span>
+                        <span class="skill-tag">BitBucket</span>
+                        <span class="skill-tag">Visual Studio</span>
+                        <span class="skill-tag">SonarLint</span>
+                        <span class="skill-tag">SonarQube</span>
+                        <span class="skill-tag">TFS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Agile Methodologies</h3>
+                    <div class="skill-level">Expert</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Agile</span>
+                        <span class="skill-tag">Sprint Planning</span>
+                        <span class="skill-tag">Performance Optimization</span>
+                        <span class="skill-tag">Frontend Performance Optimization</span>
+                        <span class="skill-tag">Bundle Budgeting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section-checkpoint" id="education" data-checkpoint="5">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">Academic credentials and continuing education</p>
+            </div>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-period">Sept 2024 – April 2025</div>
+                    <h3 class="education-degree">Graduate Certificate in Project Management</h3>
+                    <h4 class="education-institution">Sheridan College Institute of Technology and Advanced Learning</h4>
+                    <p class="education-location">Mississauga, Canada</p>
+                    <p class="education-description">Advanced studies in project management methodologies, leadership principles, and strategic planning for technology projects.</p>
+                    <div class="education-details">
+                        <span class="detail-item">Project Management</span>
+                        <span class="detail-item">Leadership</span>
+                        <span class="detail-item">Agile Methodologies</span>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-period">Sept 2023 – April 2024</div>
+                    <h3 class="education-degree">Graduate Certificate in Artificial Intelligence and Software Engineering</h3>
+                    <h4 class="education-institution">Algonquin College of Applied Arts and Technology</h4>
+                    <p class="education-location">Ottawa, Canada</p>
+                    <p class="education-description">Specialized program focusing on AI/ML technologies, software engineering principles, and modern development practices.</p>
+                    <div class="education-details">
+                        <span class="detail-item">Artificial Intelligence</span>
+                        <span class="detail-item">Machine Learning</span>
+                        <span class="detail-item">Software Engineering</span>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-period">Aug 2016 - Nov 2020</div>
+                    <h3 class="education-degree">Bachelor's in Computer Engineering</h3>
+                    <h4 class="education-institution">Mumbai University</h4>
+                    <p class="education-location">Mumbai, India</p>
+                    <p class="education-description">Comprehensive foundation in computer science fundamentals, programming methodologies, and software engineering principles.</p>
+                    <div class="education-details">
+                        <span class="detail-item">Computer Engineering</span>
+                        <span class="detail-item">Software Development</span>
+                        <span class="detail-item">Programming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section class="section-checkpoint" id="connect" data-checkpoint="6">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Contact information and professional networking</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:calvincrasto13@gmail.com">calvincrasto13@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+13437771589">+1 (343)-777-1589</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Ontario, Canada</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/calvincrasto/" target="_blank">linkedin.com/in/calvincrasto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Calvin Oswin Crasto. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
